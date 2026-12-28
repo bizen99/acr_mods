@@ -12,13 +12,15 @@ créditos de cada tramo.
 | Tramo | País | Descarga | Créditos |
 |---|---|---|---|
 | Gelsa – Velilla de Ebro (Velilla, RUTA) | España | [Gelsa_Velilla.zip](https://github.com/bizen99/acr_mods/releases/tag/gelsa-velilla-v1.0) | [CREDITS.md](tramos/gelsa-velilla/CREDITS.md) |
+| Montón | España | [Monton.zip](https://github.com/bizen99/acr_mods/releases/tag/monton-v1.0) | [CREDITS.md](tramos/monton/CREDITS.md) |
 
 ## Cómo instalar un tramo
 
 1. Descarga el ZIP desde la Release correspondiente.
 2. Descomprímelo.
-3. Copia la carpeta `Gelsa_Velilla` (con sus archivos `zz_*.pak`, `zz_*.ucas`,
-   `zz_*.utoc` y el `*.CREDITS.md`) en la carpeta de mods de Assetto Corsa Rally.
+3. Copia la carpeta que contiene el ZIP (por ejemplo `Gelsa_Velilla` o `Monton`, con
+   sus archivos `zz_*.pak`, `zz_*.ucas`, `zz_*.utoc` y el `*.CREDITS.md`) en la
+   carpeta de mods de Assetto Corsa Rally.
 
 ## Créditos y licencias
 
