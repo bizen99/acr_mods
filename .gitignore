@@ -1,0 +1,7 @@
+# Mods empaquetados: se publican como assets de las Releases, no en Git
+*.zip
+*.pak
+*.ucas
+*.utoc
+*.7z
+*.rar
