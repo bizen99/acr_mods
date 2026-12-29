@@ -11,7 +11,7 @@ créditos de cada tramo.
 
 | Tramo | País | Descarga | Créditos |
 |---|---|---|---|
-| Gelsa – Velilla de Ebro (Velilla, RUTA) | España | [Gelsa_Velilla.zip](https://github.com/bizen99/acr_mods/releases/tag/gelsa-velilla-v1.0) | [CREDITS.md](tramos/gelsa-velilla/CREDITS.md) |
+| Gelsa – Velilla de Ebro (Velilla, RUTA) | España | [Gelsa_Velilla.zip](https://github.com/bizen99/acr_mods/releases/tag/gelsa-velilla-v1.1) | [CREDITS.md](tramos/gelsa-velilla/CREDITS.md) |
 | Montón | España | [Monton.zip](https://github.com/bizen99/acr_mods/releases/tag/monton-v1.0) | [CREDITS.md](tramos/monton/CREDITS.md) |
 
 ## Cómo instalar un tramo
