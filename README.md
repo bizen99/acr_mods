@@ -11,16 +11,18 @@ créditos de cada tramo.
 
 | Tramo | País | Descarga | Créditos |
 |---|---|---|---|
-| Gelsa – Velilla de Ebro (Velilla, RUTA) | España | [Gelsa_Velilla.zip](https://github.com/bizen99/acr_mods/releases/tag/gelsa-velilla-v1.1) | [CREDITS.md](tramos/gelsa-velilla/CREDITS.md) |
+| Gelsa - Velilla de Ebro (Velilla, RUTA) | España | [Gelsa_Velilla.zip](https://github.com/bizen99/acr_mods/releases/tag/gelsa-velilla-v1.1) | [CREDITS.md](tramos/gelsa-velilla/CREDITS.md) |
 | Montón | España | [Monton.zip](https://github.com/bizen99/acr_mods/releases/tag/monton-v1.14) | [CREDITS.md](tramos/monton/CREDITS.md) |
+| Pista de entrenamiento (Asfalto / Tierra) | España | [Pista_Entrenamiento.zip](https://github.com/bizen99/acr_mods/releases/tag/pista-entrenamiento-v1.0) | [CREDITS.md](tramos/pista-entrenamiento/CREDITS.md) |
 
 ## Cómo instalar un tramo
 
 1. Descarga el ZIP desde la Release correspondiente.
 2. Descomprímelo.
-3. Copia la carpeta que contiene el ZIP (por ejemplo `Gelsa_Velilla` o `Monton`, con
-   sus archivos `zz_*.pak`, `zz_*.ucas`, `zz_*.utoc` y el `*.CREDITS.md`) en la
-   carpeta de mods de Assetto Corsa Rally.
+3. Copia la carpeta que contiene el ZIP (por ejemplo `Gelsa_Velilla`, `Monton` o
+   `Pista_Entrenamiento`, con sus archivos `zz_*.pak`, `zz_*.ucas`, `zz_*.utoc` y
+   los `*.CREDITS.md`) en la carpeta de mods de Assetto Corsa Rally.
+4. Abre ACR Launcher y pulsa **Merge now**.
 
 ## Créditos y licencias
 
