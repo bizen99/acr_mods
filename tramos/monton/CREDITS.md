@@ -27,7 +27,7 @@ The terrain, trees and ground come from open data. Their licences require this c
   SIOSE AR land cover (IGN) and declared crops (SIGPAC, FEGA): used for fields, meadows and forest on the ground.  
   Licence: CC BY 4.0. https://www.siose.es/
 - **© OpenStreetMap contributors (ODbL)**  
-  OpenStreetMap roads (Overpass API): used for finding the route.  
+  OpenStreetMap roads (Overpass API): used for finding the route; building footprints (Overpass API): used for placing the village buildings.  
   Licence: ODbL 1.0. https://www.openstreetmap.org/copyright
 
 ## Sharing this stage
