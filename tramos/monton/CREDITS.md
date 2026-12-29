@@ -29,6 +29,9 @@ The terrain, trees and ground come from open data. Their licences require this c
 - **© OpenStreetMap contributors (ODbL)**  
   OpenStreetMap roads (Overpass API): used for finding the route; building footprints (Overpass API): used for placing the village buildings.  
   Licence: ODbL 1.0. https://www.openstreetmap.org/copyright
+- **© Dirección General del Catastro (Ministerio de Hacienda)**  
+  Building footprints (Catastro INSPIRE WFS, EPSG:25830): used to complete the village buildings.  
+  Reuse with attribution: https://www.catastro.hacienda.gob.es/
 
 ## Sharing this stage
 
