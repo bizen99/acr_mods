@@ -14,7 +14,7 @@ créditos de cada tramo.
 | Gelsa - Velilla de Ebro (Velilla, RUTA) | España | [Gelsa_Velilla.zip](https://github.com/bizen99/acr_mods/releases/tag/gelsa-velilla-v1.1) | [CREDITS.md](tramos/gelsa-velilla/CREDITS.md) |
 | Montón | España | [Monton.zip](https://github.com/bizen99/acr_mods/releases/tag/monton-v1.14) | [CREDITS.md](tramos/monton/CREDITS.md) |
 | Pista de entrenamiento (Asfalto / Tierra) | España | [Pista_Entrenamiento.zip](https://github.com/bizen99/acr_mods/releases/tag/pista-entrenamiento-v2.1) | [CREDITS.md](tramos/pista-entrenamiento/CREDITS.md) |
-| San Juste - Fiscal (Borrastre) | España | [San_Juste_Fiscal.zip](https://github.com/bizen99/acr_mods/releases/tag/san-juste-fiscal-v1.0) | [CREDITS.md](tramos/san-juste-fiscal/CREDITS.md) |
+| San Juste - Fiscal (Borrastre) | España | [San_Juste_Fiscal.zip](https://github.com/bizen99/acr_mods/releases/tag/san-juste-fiscal-v1.1) | [CREDITS.md](tramos/san-juste-fiscal/CREDITS.md) |
 
 ## Cómo instalar un tramo
 
